@@ -1,65 +1,44 @@
-<h1 align="center">👾✨ Hey there, I'm Sirish Koirala! ✨👾</h1>
+<h1 align="center">Sirish Koirala</h1>
+<p align="center"><b>Software Engineer · Entrepreneur</b><br>Nepal</p>
 
-<img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="100%" alt="Coding GIF">
-
-🚀 **Full-Stack Web Dev | JavaScript Enthusiast | Problem Solver**  
-
-🎯 Currently **building awesome stuff with React, Next.js & NestJS**  
-🌱 **Exploring the deep dark secrets of Node.js & Backend magic**  
-💡 Ask me **anything about JavaScript, React, and full-stack dev!**  
-📩 **Hit me up at:** **sirish.webdev@gmail.com**  
-🌐 **Portfolio:** [sirishkoirala.com.np](https://sirishkoirala.com.np)  
-👀 **![Profile Views](https://komarev.com/ghpvc/?username=sirishkoirala&color=brightgreen)**
-
----
-
-## 🌍 Connect with me & let's vibe! 🎸  
-<div align="center">
-  <a href="https://www.linkedin.com/in/Sirishkoirala" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.instagram.com/sirishxkoirala" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-F56040?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-  <a href="https://www.facebook.com/sirishxkoirala/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-  <a href="https://sirishkoirala.com.np/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=website&logoColor=white" alt="Website Badge"/>
-  </a>
-</div>
-
----
-
-## ⚡ Tech Stack & Superpowers 🦸‍♂️
-🖥️ **Frontend:**  
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,next,tailwind,figma&perline=7)](https://skillicons.dev)
-
-⚙️ **Backend & Database:**  
-[![My Skills](https://skillicons.dev/icons?i=nodejs,nest,postgres,mongodb,sequelize,prisma,php&perline=7)](https://skillicons.dev)
-
-🛠 **Dev Tools & Other:**  
-[![My Skills](https://skillicons.dev/icons?i=aws,git,github,bitbucket,cpp,c,discord&perline=7)](https://skillicons.dev)
-
----
-
-## 📊 GitHub Stats 🚀  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sirishkoirala&show_icons=true&theme=radical&count_private=true" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sirishkoirala&theme=radical" height="165">
+  <a href="https://sirishkoirala.com.np/"><img src="https://img.shields.io/badge/Website-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/sirishkoirala"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:sirish.webdev@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.yukta.app/team/sirish-koirala"><img src="https://img.shields.io/badge/Yukta-0d1117?style=for-the-badge" alt="Yukta Applications"></a>
 </p>
 
----
+```ts
+const sirish = {
+  role: ["Software Engineer", "Entrepreneur"],
+  founder: "Yukta Applications",
+  engineer: "CareKernel",
+  stack: ["TypeScript", "React", "Next.js", "NestJS", "PostgreSQL"],
+  education: "BSc CSIT, Tribhuvan University",
+};
+```
 
-## 🏆 Fun Stuff  
-💹 **Love Trading**         
-🎮 **Gaming Enthusiast** 🎧 **Music Lover** 🤯 **Code & Bugs**                    
-🥑 **Team JavaScript** 🏋️‍♂️ **Lifting Code & Weights** 🚀 **Always Learning**                 
- 
+I build full-stack products end to end, from the database schema to the interface, and I run a software company alongside the engineering.
 
+## What I'm working on
 
-> "Code like a rockstar, debug like a detective. 🕵️‍♂️"  
+**[Yukta Applications](https://www.yukta.app/team/sirish-koirala)** · Founder and Chief Marketing Officer  
+A software product company in Biratnagar, Nepal. I work on backend systems and APIs as well as growth and sales. I also architected its school and college ERP, which covers academics, finance, HR, attendance and reporting.
 
----
+**CareKernel** · Core / Senior Software Engineer  
+A healthcare platform based in Sydney, Australia. I design REST APIs and microservices, and have built shift scheduling, Stripe payments and automated tests with Jest.
 
-🔥 **If you made it this far, drop a ⭐ on my repos and let's build something epic!** 😎  
+## Tools I use
+
+**Languages and frontend**  
+![JavaScript, TypeScript, React, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=js,ts,react,next,tailwind)
+
+**Backend and data**  
+![Node.js, NestJS, PostgreSQL, Sequelize](https://skillicons.dev/icons?i=nodejs,nest,postgres,sequelize)
+
+**Testing, cloud and workflow**  
+![Jest, AWS, Git, GitHub, Bitbucket](https://skillicons.dev/icons?i=jest,aws,git,github,bitbucket)
+
+## Get in touch
+
+Email me at [sirish.webdev@gmail.com](mailto:sirish.webdev@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/sirishkoirala).
