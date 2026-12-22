@@ -32,6 +32,4 @@ Software product company, Biratnagar, Nepal
 | Frontend | React, Next.js, Tailwind CSS, Ant Design, SWR |
 | Quality and delivery | Jest, AWS, Git, code review, mentoring |
 
-## Public code
-
-Most of my professional work lives in private repositories. The best public example is **[Letzfix](https://github.com/sirishkoirala/Letzfix-All)**, a device repair platform in TypeScript with a NestJS API, a Next.js booking site and a React admin app. It includes JWT authentication, store-level data access, appointments and invoicing.
+Most of my work lives in private repositories.
