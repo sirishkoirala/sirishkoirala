@@ -1,44 +1,37 @@
-<h1 align="center">Sirish Koirala</h1>
-<p align="center"><b>Software Engineer · Entrepreneur</b><br>Nepal</p>
+<img src="assets/header.svg" width="100%" alt="Sirish Koirala, Senior Software Engineer and Entrepreneur">
 
-<p align="center">
-  <a href="https://sirishkoirala.com.np/"><img src="https://img.shields.io/badge/Website-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/sirishkoirala"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:sirish.webdev@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.yukta.app/team/sirish-koirala"><img src="https://img.shields.io/badge/Yukta-0d1117?style=for-the-badge" alt="Yukta Applications"></a>
-</p>
+I design and ship full-stack products end to end: data model, APIs, interface and the engineering practices around them. I'm a senior software engineer at **CareKernel** and the founder of **[Yukta Applications](https://www.yukta.app/team/sirish-koirala)**, a software product company in Nepal.
 
-```ts
-const sirish = {
-  role: ["Software Engineer", "Entrepreneur"],
-  founder: "Yukta Applications",
-  engineer: "CareKernel",
-  stack: ["TypeScript", "React", "Next.js", "NestJS", "PostgreSQL"],
-  education: "BSc CSIT, Tribhuvan University",
-};
-```
+[Website](https://sirishkoirala.com.np/) · [LinkedIn](https://www.linkedin.com/in/sirishkoirala) · [Email](mailto:sirish.webdev@gmail.com)
 
-I build full-stack products end to end, from the database schema to the interface, and I run a software company alongside the engineering.
+## Selected work
 
-## What I'm working on
+### CareKernel · Core / Senior Software Engineer
+Multi-tenant healthcare platform, Sydney, Australia
 
-**[Yukta Applications](https://www.yukta.app/team/sirish-koirala)** · Founder and Chief Marketing Officer  
-A software product company in Biratnagar, Nepal. I work on backend systems and APIs as well as growth and sales. I also architected its school and college ERP, which covers academics, finance, HR, attendance and reporting.
+- Cut average API response times by 35–45% on a platform with 500+ daily active users.
+- Designed and built 35+ REST endpoints and microservices, plus a nurse delivery system with real-time shift scheduling and financial calculations.
+- Integrated Stripe, which reduced manual payment processing by around 70%.
+- Implemented unit and integration testing with Jest, and split a legacy codebase into modular components.
+- Mentored three junior engineers.
 
-**CareKernel** · Core / Senior Software Engineer  
-A healthcare platform based in Sydney, Australia. I design REST APIs and microservices, and have built shift scheduling, Stripe payments and automated tests with Jest.
+### Yukta Applications · Founder
+Software product company, Biratnagar, Nepal
 
-## Tools I use
+- Architected and launched a school and college ERP used by 1,000+ people a day, covering academics, finance, HR, attendance and reporting.
+- Designed its database architecture and its role- and permission-based access control.
+- Led the engineering team, setting the development workflow, code standards and reusable architecture patterns.
+- Work across revenue growth, sales strategy and priorities as well as the backend.
 
-**Languages and frontend**  
-![JavaScript, TypeScript, React, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=js,ts,react,next,tailwind)
+## Core stack
 
-**Backend and data**  
-![Node.js, NestJS, PostgreSQL, Sequelize](https://skillicons.dev/icons?i=nodejs,nest,postgres,sequelize)
+| Area | Tools |
+| --- | --- |
+| Backend | TypeScript, Node.js, NestJS, REST APIs, microservices |
+| Data | PostgreSQL, Sequelize, schema design, query optimization |
+| Frontend | React, Next.js, Tailwind CSS, Ant Design, SWR |
+| Quality and delivery | Jest, AWS, Git, code review, mentoring |
 
-**Testing, cloud and workflow**  
-![Jest, AWS, Git, GitHub, Bitbucket](https://skillicons.dev/icons?i=jest,aws,git,github,bitbucket)
+## Public code
 
-## Get in touch
-
-Email me at [sirish.webdev@gmail.com](mailto:sirish.webdev@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/sirishkoirala).
+Most of my professional work lives in private repositories. The best public example is **[Letzfix](https://github.com/sirishkoirala/Letzfix-All)**, a device repair platform in TypeScript with a NestJS API, a Next.js booking site and a React admin app. It includes JWT authentication, store-level data access, appointments and invoicing.
