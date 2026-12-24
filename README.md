@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="Sirish Koirala, Senior Software Engineer and Entrepreneur">
 
-I design and ship full-stack products end to end: data model, APIs, interface and the engineering practices around them. I'm a senior software engineer at **CareKernel** and the founder of **[Yukta Applications](https://www.yukta.app/team/sirish-koirala)**, a software product company in Nepal.
+I design and ship full-stack products end to end: data model, APIs, interface and the engineering practices around them. I'm a senior software engineer at **CareKernel** and a co-founder of **[Yukta Applications](https://www.yukta.app/team/sirish-koirala)**, a software product company in Nepal.
 
 [Website](https://sirishkoirala.com.np/) · [LinkedIn](https://www.linkedin.com/in/sirishkoirala) · [Email](mailto:sirish.webdev@gmail.com)
 
@@ -15,7 +15,7 @@ Multi-tenant healthcare platform, Sydney, Australia
 - Implemented unit and integration testing with Jest, and split a legacy codebase into modular components.
 - Mentored three junior engineers.
 
-### Yukta Applications · Founder
+### Yukta Applications · Co-founder
 Software product company, Biratnagar, Nepal
 
 - Architected and launched a school and college ERP used by 1,000+ people a day, covering academics, finance, HR, attendance and reporting.
